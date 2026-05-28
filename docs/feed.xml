@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Murph: Embodied AI Field Notes</title>
+    <link>https://sdbhosale.github.io/murph</link>
+    <description>A daily deep dive into one paper or talk from the frontier of vision-language-action models, vision-language models, physical AI, embodied AI, and general robotics intelligence. Each topic is explored in two linked ~25-minute episodes, in the spirit of a CoRL / RSS paper session. Built and narrated automatically overnight.</description>
+    <atom:link href="https://sdbhosale.github.io/murph/feed.xml" rel="self"/>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <image>
+      <url>https://sdbhosale.github.io/murph/cover.jpg</url>
+      <title>Murph: Embodied AI Field Notes</title>
+      <link>https://sdbhosale.github.io/murph</link>
+    </image>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 28 May 2026 14:47:49 +0000</lastBuildDate>
+    <itunes:author>Murph</itunes:author>
+    <itunes:category text="Technology"/>
+    <itunes:image href="https://sdbhosale.github.io/murph/cover.jpg"/>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Murph</itunes:name>
+      <itunes:email>noreply@example.com</itunes:email>
+    </itunes:owner>
+    <itunes:summary>A daily deep dive into one paper or talk from the frontier of vision-language-action models, vision-language models, physical AI, embodied AI, and general robotics intelligence. Each topic is explored in two linked ~25-minute episodes, in the spirit of a CoRL / RSS paper session. Built and narrated automatically overnight.</itunes:summary>
+    <item>
+      <title>Trailer · Welcome to Murph — Embodied AI Field Notes</title>
+      <description>&lt;p&gt;An introduction to Murph: a daily deep dive into one paper or talk from the frontier of vision-language-action models, vision-language models, physical AI, embodied AI, and general robotics intelligence — explored in two linked ~25-minute episodes, in the spirit of a CoRL / RSS paper session.&lt;/p&gt;&lt;p&gt;First full episode coming next: the work that made the case that a web-scale vision-language model can be turned into a robot policy.&lt;/p&gt;</description>
+      <guid isPermaLink="false">murph-2026-05-28-trailer</guid>
+      <enclosure url="https://sdbhosale.github.io/murph/audio/2026-05-28-trailer.mp3" length="1295712" type="audio/mpeg"/>
+      <pubDate>Thu, 28 May 2026 06:00:00 -0400</pubDate>
+      <itunes:duration>03:35</itunes:duration>
+      <itunes:subtitle>What this show is, and why robotics intelligence is moving so fast.</itunes:subtitle>
+      <itunes:episodeType>trailer</itunes:episodeType>
+    </item>
+  </channel>
+</rss>

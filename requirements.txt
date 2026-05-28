@@ -1,0 +1,12 @@
+arxiv
+requests
+beautifulsoup4
+lxml
+pymupdf
+youtube-transcript-api
+kokoro-onnx
+soundfile
+lameenc
+feedgen
+pillow
+numpy
