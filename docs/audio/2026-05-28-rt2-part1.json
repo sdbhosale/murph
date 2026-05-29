@@ -1,0 +1,10 @@
+{
+  "title": "2026-05-28 · RT-2: Vision-Language-Action Models — Part 1 (Outbound)",
+  "subtitle": "How DeepMind turned an internet-scale vision-language model into a robot.",
+  "description": "<p>Part 1 of a two-part deep dive on <strong>RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control</strong> (Brohan/Zitkovich et al., Google DeepMind, 2023) — the paper that popularized the term VLA. The outbound leg covers the motivation (web-scale knowledge vs. data-scarce robots), the core trick of expressing actions as text tokens, and co-fine-tuning to act without forgetting.</p><p>Sources: <a href=\"https://arxiv.org/abs/2307.15818\">Paper (arXiv 2307.15818)</a> · <a href=\"https://robotics-transformer2.github.io/\">Project page</a> · <a href=\"https://proceedings.mlr.press/v229/zitkovich23a.html\">CoRL 2023 proceedings</a> · <a href=\"https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/\">DeepMind explainer video</a> · <a href=\"https://www.youtube.com/watch?v=evNJV5v6o-w\">Chelsea Finn talk (MIT, 2023)</a></p>",
+  "pubDate": "2026-05-28T06:00:00-04:00",
+  "guid": "murph-2026-05-28-rt2-part1",
+  "season": 20260528,
+  "episode": 1,
+  "episode_type": "full"
+}
